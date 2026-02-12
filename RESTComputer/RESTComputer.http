@@ -1,0 +1,6 @@
+@RESTComputer_HostAddress = http://localhost:5115
+
+GET {{RESTComputer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
